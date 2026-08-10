@@ -108,8 +108,12 @@
 <!-- ─────────────────────────── ENGLISH ─────────────────────────── -->
 <div data-lang="en" class="on">
 
-  <p class="lead">My work is about which tasks can reasonably be handed to models and digital systems,
-  which cannot, and how that line is changing.</p>
+  <p class="lead">I work on which tasks belong to the physical world and which belong to the digital one,
+  and on how the boundary between them changes.</p>
+
+  <p>I run my own daily affairs the same way, using vibe coding for ordinary personal things
+  instead of keeping it to work hours. Practising it in everyday life is how I try to understand
+  that boundary in concrete terms.</p>
 
   <p>I use models in most of my engineering work. Working with them closely exposes specific
   limitations in current methods and tools. Those limitations motivated the tools listed
@@ -118,62 +122,45 @@
   <h2>Research</h2>
 
   <div class="thread"><b>Efficient LLM training and systems</b>
-    <span>In large-model training, the memory and communication cost of backpropagation usually
-    becomes a bottleneck earlier than raw compute does. I work on reducing it through
-    zeroth-order optimization, second-order information, and low-rank communication
-    compression.</span></div>
+    <span>In large-model training, the memory and communication cost of backpropagation is a
+    bottleneck. My starting point is low-rank structure: on most tasks the optimizer state is far
+    from dense, and its effective rank is low. I use that to cut the cost, through zeroth-order
+    optimization, second-order information, and low-rank communication.</span></div>
 
   <div class="thread"><b>LLM harness and agent systems</b>
     <span>The same model performs quite differently depending on the harness built around it.
-    I want to know how far harness design can substitute for model scale, and how to
-    measure that properly.</span></div>
+    I want to locate the real boundary between what the harness contributes and what the model
+    contributes, so that the two can be combined deliberately, and to work out how to measure
+    that boundary properly.</span></div>
 
-  <div class="thread"><b>Reliable monitoring in high-stakes settings</b>
-    <span>Fairness and reliability criteria are usually placed on the risk model. I think several
-    of them belong at the monitoring layer. I also study how to divide the work between
-    language models, which handle semantics, and deterministic solvers, which handle
-    numbers.</span></div>
+  <div class="thread"><b>Statistical monitoring and language models: dividing the work</b>
+    <span>Language models are not universal. Where reliability requirements are high, deciding
+    whether a process is out of control still rests on statistical monitoring. What those methods
+    cannot read is semantics: free-text records, safety notices, written procedures. Language
+    models cover that gap. I study how the two should split the job, with deterministic monitoring
+    on the numbers and the model on the semantics. Fairness and reliability criteria are usually placed on the risk
+    model; I think several of them belong at the monitoring layer.</span></div>
 
   <div class="thread"><b>Video and multimodal generation</b>
     <span>Temporal consistency in video editing, the main line of my master's work.</span></div>
 
-  <h2>Applications</h2>
+  <h2>LLMs in vertical domains</h2>
 
-  <p>I work closely with people in two industries, and much of the work below came out of
-  those settings:</p>
+  <p>The research above was carried out in the following two settings.</p>
 
   <div class="thread"><b>Healthcare</b>
     <span>Clinical record quality control, risk-adjusted monitoring for patient safety,
     and software quality in bioinformatics.</span></div>
 
   <div class="thread"><b>Power systems</b>
-    <span>Large models under the operational constraints of the grid.</span></div>
+    <span>Large models under the operational constraints of the grid. The most complete piece of
+    that work is in electricity market trading.</span></div>
 
 
   <h2>Publications</h2>
   <p class="eq">* equal contribution &nbsp;·&nbsp; ✉ corresponding author &nbsp;·&nbsp; entries without a venue are under submission</p>
 
   <div class="year">2026</div>
-  <div class="pub">
-    <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
-    <div class="a"><b>Sizhe Dang</b>*, Yangyang Guo*, Yanjun Zhao*, Haishan Ye, Xiaodong Zheng, Guang Dai, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
-  </div>
-  <div class="pub">
-    <div class="t">Deforming Videos to Masks: Flow Matching for Referring Video Segmentation</div>
-    <div class="a">Zanyi Wang, Dengyang Jiang, Liuzhuozheng Li, <b>Sizhe Dang</b>, Chengzu Li, Harry Yang, Guang Dai, Mengmeng Wang, Jingdong Wang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
-  </div>
-  <div class="pub">
-    <div class="t">AffordanceSAM: Segment Anything Once More in Affordance Grounding</div>
-    <div class="a">Dengyang Jiang, Zanyi Wang, Hengzhuang Li, <b>Sizhe Dang</b>, Teli Ma, Wei Wei, Guang Dai, Lei Zhang, Harry Yang, Mengmeng Wang</div>
-    <div class="v"><span class="venue">ACM MM 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
-  </div>
-  <div class="pub">
-    <div class="t">BioTester: An AI-Driven Automated Testing Framework for Identifying Potential Quality Risks in Bioinformatics Software</div>
-    <div class="a">Xin Lian, Jiayin Wang, <b>Sizhe Dang</b>, Tianxiang Xu</div>
-    <div class="v"><span class="venue">Briefings in Bioinformatics</span> · <span class="ok">accepted</span></div>
-  </div>
   <div class="pub">
     <div class="t">ZOO: A Unified Toolbox That Makes Zeroth-Order LLM Fine-Tuning Measurable</div>
     <div class="a"><b>Sizhe Dang</b>, Yuqian Liu, Xin Lai, Xiaodong Zheng</div>
@@ -212,23 +199,43 @@
     <div class="a">Tianxiang Xu, Xiaoyan Zhu, Xin Lai, <b>Sizhe Dang</b>, Xin Lian, Hangyu Cheng, Jiayin Wang</div>
     <div class="v"><a href="https://arxiv.org/abs/2603.22018">arXiv</a></div>
   </div>
-  <div class="year">2025</div>
   <div class="pub">
-    <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs — A Hessian-Informed Zeroth-Order Optimizer</div>
-    <div class="a">Yanjun Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Yi Qian, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2025</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+    <div class="t">AffordanceSAM: Segment Anything Once More in Affordance Grounding</div>
+    <div class="a">Dengyang Jiang, Zanyi Wang, Hengzhuang Li, <b>Sizhe Dang</b>, Teli Ma, Wei Wei, Guang Dai, Lei Zhang, Harry Yang, Mengmeng Wang</div>
+    <div class="v"><span class="venue">ACM MM 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
   </div>
+  <div class="pub">
+    <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
+    <div class="a"><b>Sizhe Dang</b>*, Yangyang Guo*, Yanjun Zhao*, Haishan Ye, Xiaodong Zheng, Guang Dai, Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">Deforming Videos to Masks: Flow Matching for Referring Video Segmentation</div>
+    <div class="a">Zanyi Wang, Dengyang Jiang, Liuzhuozheng Li, <b>Sizhe Dang</b>, Chengzu Li, Harry Yang, Guang Dai, Mengmeng Wang, Jingdong Wang</div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">BioTester: An AI-Driven Automated Testing Framework for Identifying Potential Quality Risks in Bioinformatics Software</div>
+    <div class="a">Xin Lian, Jiayin Wang, <b>Sizhe Dang</b>, Tianxiang Xu</div>
+    <div class="v"><span class="venue">Briefings in Bioinformatics</span> · <span class="ok">accepted</span></div>
+  </div>
+<div class="year">2025</div>
   <div class="pub">
     <div class="t">VidEvo: Evolving Video Editing through Exhaustive Temporal Modeling</div>
     <div class="a"><b>Sizhe Dang</b>, Huan Liu, Mengmeng Wang, Xin Lai, Guang Dai, Jingdong Wang</div>
     <div class="v"><span class="venue">IJCAI 2025</span> · <span class="ok">accepted</span> · <a href="https://www.ijcai.org/proceedings/2025/99">proceedings</a></div>
   </div>
   <div class="pub">
+    <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs — A Hessian-Informed Zeroth-Order Optimizer</div>
+    <div class="a">Yanjun Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Yi Qian, Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2025</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+  </div>
+  <div class="pub">
     <div class="t">Less is More: Embracing Sparsity and Interpolation with Esiformer for Time-Series Forecasting</div>
     <div class="a">Yangyang Guo, Yanjun Zhao, <b>Sizhe Dang</b>, Tian Zhou, Liang Sun, Yi Qian</div>
     <div class="v"><span class="venue">ICASSP 2025</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2410.05726">arXiv</a></div>
   </div>
-  <div class="year">2024</div>
+<div class="year">2024</div>
   <div class="pub">
     <div class="t">Generating Action-Conditioned Prompts for Open-Vocabulary Video Action Recognition</div>
     <div class="a">Chengyou Jia, Minnan Luo, Xiaojun Chang, Zhuohang Dang, Mingfei Han, Mengmeng Wang, Guang Dai, <b>Sizhe Dang</b>, Jingdong Wang</div>
@@ -246,31 +253,32 @@
     <div class="v"><span class="venue">ICONIP 2023</span> · <span class="ok">accepted</span></div>
   </div>
 
-  <h2>Open source</h2>
-  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
-    <div class="d">A unified toolbox for zeroth-order LLM fine-tuning. Eight published methods on
-    one code path, a multi-seed arena under equal tuning budget, and a true-gradient microscope
-    that scores any configuration against exact backpropagation.</div></div>
-  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/FZOO">FZOO</a></div>
-    <div class="d">Reference implementation for the ICLR 2026 paper.</div></div>
+  <h2>Tools</h2>
   <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/tmuxgo">tmuxgo</a></div>
     <div class="d">A tmux session navigator in Go. One expandable tree over sessions, windows and
-    panes; session templates; directory-anchored sessions; popup mode. Single static binary,
+    panes, session templates, directory-anchored sessions, popup mode. Single static binary,
     no daemon, no config required.</div></div>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/skiff">Skiff</a></div>
+    <div class="d">An iOS SSH and tmux terminal, written in Swift and SwiftUI on top of SwiftTerm
+    and SwiftNIO SSH. The core piece is a hand-written single-hop ProxyJump: open a direct-tcpip
+    channel through the bastion, then run a second SSH handshake inside that tunnel. No relay is
+    installed anywhere, and tmux keeps ownership of the session, so a laptop can attach to the
+    very same session with plain <code>ssh</code> at any time.</div></div>
+  <p class="soon">Code that accompanies a paper is linked from the <code>code</code> entry of that
+  paper above.</p>
 
   <h2>Collaboration</h2>
 
-  <p>I am interested in collaboration on both the academic and the applied side. On the
-  academic side, any of the research questions above: efficient training, harness design,
-  monitoring reliability. On the applied side, I already work with several groups in
-  healthcare and power systems, and would be glad to take on more.</p>
+  <p>On the academic side, any of the research questions above: efficient training, harness
+  design, statistical monitoring. On the applied side, I work closely with people in healthcare
+  and in power systems, and I am open to new collaborations.</p>
 
-  <p>If any of this overlaps with your own work, feel free to write.
-  <a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a></p>
+  <p>If any of this overlaps with what you are doing, please write. I would especially like to
+  hear from anyone trying to work out where the boundary between the physical and the digital
+  world actually lies. <a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a></p>
 
   <h2>Notes</h2>
-  <p>I keep notes on the problems I run into when using models for everyday engineering
-  work. Most of them are the kind papers do not discuss.</p>
+  <p>Scattered thoughts: what I have run into lately while using vibe coding. Comments welcome.</p>
   <p class="soon">In progress.</p>
 
 </div>
@@ -278,7 +286,10 @@
 <!-- ─────────────────────────── 中文 ─────────────────────────── -->
 <div data-lang="zh">
 
-  <p class="lead">我关注模型与数字系统适合承担哪些任务，以及它们的适用范围会怎么变化。</p>
+  <p class="lead">我关注物理世界和数字世界各自适合承担哪些任务，以及两者的边界会怎么变化。</p>
+
+  <p>也因为这个，我在日常生活里大量用 vibe coding 的思路处理个人事务，把它和生活本身融在一起。
+  我想通过这种实践，把这条边界理解得更具体。</p>
 
   <p>我的大部分工程工作都会用到模型。真正深入使用后，才会看清现有方法和工具的具体问题。
   下面的工具和几个研究问题都由此而来。</p>
@@ -286,55 +297,38 @@
   <h2>研究方向 · Research</h2>
 
   <div class="thread"><b>大模型高效训练与系统 <span style="font-weight:400;color:var(--muted)">Efficient LLM Training &amp; Systems</span></b>
-    <span>训练大模型时，反向传播的显存和通信开销往往比算力更早成为瓶颈。我从零阶优化、
-    二阶信息利用和低秩通信压缩三个方向来降低这部分开销。</span></div>
+    <span>训练大模型时，反向传播的显存和通信开销是一个瓶颈。我的出发点是低秩结构：多数任务里
+    优化器状态远没有那么稠密，有效秩很低。围绕这一点，我从零阶优化、二阶信息利用和低秩通信
+    三个方向来降低这部分开销。</span></div>
 
   <div class="thread"><b>LLM Harness 与智能体系统 <span style="font-weight:400;color:var(--muted)">Harness &amp; Agent Systems</span></b>
-    <span>同一个模型，配上不同的外壳，表现会有明显差别。我想弄清楚外壳设计能在多大程度上替代
-    模型规模，以及怎么把这件事量准。</span></div>
+    <span>同一个模型，配上不同的外壳，表现会有明显差别。我想弄清楚外壳能力和模型能力之间的
+    真实边界在哪，让两者配合起来拿到更好的结果；也想弄清楚这条边界该怎么测准。</span></div>
 
-  <div class="thread"><b>高风险场景下的可靠监控 <span style="font-weight:400;color:var(--muted)">Reliable Monitoring in High-Stakes Settings</span></b>
-    <span>公平性和可靠性的判据通常加在风险模型上。我认为其中有几条更适合放在监控这一层。
-    我也关注语言模型和确定性求解器怎么分工，前者处理语义，后者处理数值。</span></div>
+  <div class="thread"><b>统计监控与大模型的分工 <span style="font-weight:400;color:var(--muted)">Statistical Monitoring &amp; LLMs</span></b>
+    <span>大模型并不是万能的。可靠性要求高的场景里，判断一个过程是否失控，仍然要靠统计监控方法。
+    这类方法读不了的是语义：自由文本的记录、安全通告、书面规程，大模型正好补上这一块。
+    我关注的是两者怎么分工：确定性的统计监控处理数值，不确定的大模型处理语义。
+    另外，公平性和可靠性的判据现在多半加在风险模型上，我认为其中有几条更适合放在监控这一层。</span></div>
 
   <div class="thread"><b>视频与多模态生成 <span style="font-weight:400;color:var(--muted)">Video &amp; Multimodal Generation</span></b>
     <span>视频编辑中的时序一致性建模，硕士阶段的主线。</span></div>
 
-  <h2>应用 · Applications</h2>
+  <h2>大模型的垂域落地 · LLMs in Vertical Domains</h2>
 
-  <p>我在两个行业有比较多的合作，下面不少工作就是在这些场景里做出来的：</p>
+  <p>上面这些研究，我是在下面两个场景里做的。</p>
 
   <div class="thread"><b>医疗 <span style="font-weight:400;color:var(--muted)">Healthcare</span></b>
     <span>电子病历质控、面向患者安全的风险调整监控、生物信息软件质量。</span></div>
 
   <div class="thread"><b>电力系统 <span style="font-weight:400;color:var(--muted)">Power Systems</span></b>
-    <span>电网真实运行约束下的大模型应用。</span></div>
+    <span>电网真实运行约束下的大模型应用，其中做得最完整的一块是电力市场交易场景。</span></div>
 
 
   <h2>论文 · Publications</h2>
   <p class="eq">* 共同一作 &nbsp;·&nbsp; ✉ 通讯作者 &nbsp;·&nbsp; 未标注去向者为在投</p>
 
   <div class="year">2026</div>
-  <div class="pub">
-    <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
-    <div class="a"><b>Sizhe Dang</b>*, Yangyang Guo*, Yanjun Zhao*, Haishan Ye, Xiaodong Zheng, Guang Dai, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
-  </div>
-  <div class="pub">
-    <div class="t">Deforming Videos to Masks: Flow Matching for Referring Video Segmentation</div>
-    <div class="a">Zanyi Wang, Dengyang Jiang, Liuzhuozheng Li, <b>Sizhe Dang</b>, Chengzu Li, Harry Yang, Guang Dai, Mengmeng Wang, Jingdong Wang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
-  </div>
-  <div class="pub">
-    <div class="t">AffordanceSAM: Segment Anything Once More in Affordance Grounding</div>
-    <div class="a">Dengyang Jiang, Zanyi Wang, Hengzhuang Li, <b>Sizhe Dang</b>, Teli Ma, Wei Wei, Guang Dai, Lei Zhang, Harry Yang, Mengmeng Wang</div>
-    <div class="v"><span class="venue">ACM MM 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
-  </div>
-  <div class="pub">
-    <div class="t">BioTester: An AI-Driven Automated Testing Framework for Identifying Potential Quality Risks in Bioinformatics Software</div>
-    <div class="a">Xin Lian, Jiayin Wang, <b>Sizhe Dang</b>, Tianxiang Xu</div>
-    <div class="v"><span class="venue">Briefings in Bioinformatics</span> · <span class="ok">已录用</span></div>
-  </div>
   <div class="pub">
     <div class="t">ZOO: A Unified Toolbox That Makes Zeroth-Order LLM Fine-Tuning Measurable</div>
     <div class="a"><b>Sizhe Dang</b>, Yuqian Liu, Xin Lai, Xiaodong Zheng</div>
@@ -373,23 +367,43 @@
     <div class="a">Tianxiang Xu, Xiaoyan Zhu, Xin Lai, <b>Sizhe Dang</b>, Xin Lian, Hangyu Cheng, Jiayin Wang</div>
     <div class="v"><a href="https://arxiv.org/abs/2603.22018">arXiv</a></div>
   </div>
-  <div class="year">2025</div>
   <div class="pub">
-    <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs — A Hessian-Informed Zeroth-Order Optimizer</div>
-    <div class="a">Yanjun Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Yi Qian, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2025</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+    <div class="t">AffordanceSAM: Segment Anything Once More in Affordance Grounding</div>
+    <div class="a">Dengyang Jiang, Zanyi Wang, Hengzhuang Li, <b>Sizhe Dang</b>, Teli Ma, Wei Wei, Guang Dai, Lei Zhang, Harry Yang, Mengmeng Wang</div>
+    <div class="v"><span class="venue">ACM MM 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
   </div>
+  <div class="pub">
+    <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
+    <div class="a"><b>Sizhe Dang</b>*, Yangyang Guo*, Yanjun Zhao*, Haishan Ye, Xiaodong Zheng, Guang Dai, Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">Deforming Videos to Masks: Flow Matching for Referring Video Segmentation</div>
+    <div class="a">Zanyi Wang, Dengyang Jiang, Liuzhuozheng Li, <b>Sizhe Dang</b>, Chengzu Li, Harry Yang, Guang Dai, Mengmeng Wang, Jingdong Wang</div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">BioTester: An AI-Driven Automated Testing Framework for Identifying Potential Quality Risks in Bioinformatics Software</div>
+    <div class="a">Xin Lian, Jiayin Wang, <b>Sizhe Dang</b>, Tianxiang Xu</div>
+    <div class="v"><span class="venue">Briefings in Bioinformatics</span> · <span class="ok">已录用</span></div>
+  </div>
+<div class="year">2025</div>
   <div class="pub">
     <div class="t">VidEvo: Evolving Video Editing through Exhaustive Temporal Modeling</div>
     <div class="a"><b>Sizhe Dang</b>, Huan Liu, Mengmeng Wang, Xin Lai, Guang Dai, Jingdong Wang</div>
     <div class="v"><span class="venue">IJCAI 2025</span> · <span class="ok">已录用</span> · <a href="https://www.ijcai.org/proceedings/2025/99">proceedings</a></div>
   </div>
   <div class="pub">
+    <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs — A Hessian-Informed Zeroth-Order Optimizer</div>
+    <div class="a">Yanjun Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Yi Qian, Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2025</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+  </div>
+  <div class="pub">
     <div class="t">Less is More: Embracing Sparsity and Interpolation with Esiformer for Time-Series Forecasting</div>
     <div class="a">Yangyang Guo, Yanjun Zhao, <b>Sizhe Dang</b>, Tian Zhou, Liang Sun, Yi Qian</div>
     <div class="v"><span class="venue">ICASSP 2025</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2410.05726">arXiv</a></div>
   </div>
-  <div class="year">2024</div>
+<div class="year">2024</div>
   <div class="pub">
     <div class="t">Generating Action-Conditioned Prompts for Open-Vocabulary Video Action Recognition</div>
     <div class="a">Chengyou Jia, Minnan Luo, Xiaojun Chang, Zhuohang Dang, Mingfei Han, Mengmeng Wang, Guang Dai, <b>Sizhe Dang</b>, Jingdong Wang</div>
@@ -407,27 +421,27 @@
     <div class="v"><span class="venue">ICONIP 2023</span> · <span class="ok">已录用</span></div>
   </div>
 
-  <h2>开源 · Open Source</h2>
-  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
-    <div class="d">零阶大模型微调的统一工具箱：八种已发表方法收敛到同一条代码路径，等调参预算下的
-    多种子竞技场，以及对照精确反传梯度打分的「真梯度显微镜」。</div></div>
-  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/FZOO">FZOO</a></div>
-    <div class="d">ICLR 2026 论文的参考实现。</div></div>
+  <h2>工具开源 · Tools</h2>
   <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/tmuxgo">tmuxgo</a></div>
     <div class="d">Go 写的 tmux 会话导航器：单列可展开树、会话模板、目录锚定的新会话、popup 模式。
     单个静态二进制，无守护进程，零配置可跑。</div></div>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/skiff">Skiff · 一叶小舟</a></div>
+    <div class="d">iOS 上的 SSH / tmux 终端，Swift + SwiftUI，基于 SwiftTerm 与 SwiftNIO SSH 自建。
+    核心是手写的单跳 ProxyJump：连上跳板机后开 direct-tcpip channel 到内网主机，在这条隧道之上
+    再跑一次 SSH 握手。不装任何中继，会话所有权始终归 tmux，笔记本随时能用原生
+    <code>ssh + tmux attach</code> 接回同一个会话。</div></div>
+  <p class="soon">论文配套的实现，从上面各篇的 <code>code</code> 链接进去。</p>
 
   <h2>合作 · Collaboration</h2>
 
-  <p>学术和落地两方面的合作我都有兴趣。学术方面，上面这些研究问题都可以聊，高效训练、
-  harness 设计、监控可靠性都算。落地方面，医疗和电力系统这两个行业我已经和一些团队
-  在做，也欢迎新的合作。</p>
+  <p>学术方面，上面这些研究问题都可以聊：高效训练、harness 设计、统计监控。
+  落地方面，我和医疗、电力系统这两个领域合作密切，同时也欢迎新的合作。</p>
 
-  <p>如果和你正在做的事情有交集，欢迎来信。
-  <a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a></p>
+  <p>如果和你正在做的事情有交集，欢迎来信。特别是想一起弄清楚物理世界和数字世界边界的，
+  我很愿意聊。<a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a></p>
 
   <h2>随笔</h2>
-  <p>我会记下平时用模型做工程时遇到的问题。这类问题论文里通常不写，实际做起来却经常碰到。</p>
+  <p>一些杂想：最近用 vibe coding 的一些感受记在这里，欢迎探讨。</p>
   <p class="soon">整理中。</p>
 
 </div>
