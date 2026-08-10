@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sizhe Dang</title>
+<meta name="description" content="Sizhe Dang — PhD student at Xi'an Jiaotong University. Efficient LLM training and systems, LLM harness design, reliable monitoring.">
+<style>
+  :root{
+    --fg:#1a1a1a; --muted:#6b6b6b; --line:#e3e3e3; --bg:#fff;
+    --accent:#2a5a6b; --chip:#f3f5f6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --fg:#e8e8e8; --muted:#9a9a9a; --line:#2e2e2e; --bg:#151515;
+           --accent:#7fb3c4; --chip:#1f2426; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",
+         "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:56px 24px 96px}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  header{display:flex; gap:28px; align-items:flex-start; margin-bottom:14px}
+  header img{width:112px; height:150px; object-fit:cover; border-radius:4px; flex:none}
+  h1{font-size:30px; margin:0 0 6px; letter-spacing:.01em}
+  .role{color:var(--muted); margin:0 0 10px}
+  .links{font-size:14.5px; color:var(--muted)}
+  .links a{margin-right:14px}
+
+  .langbar{margin:22px 0 34px; display:flex; gap:8px}
+  .langbar button{
+    font:inherit; font-size:13.5px; padding:5px 14px; cursor:pointer;
+    border:1px solid var(--line); background:transparent; color:var(--muted);
+    border-radius:999px;
+  }
+  .langbar button[aria-pressed="true"]{
+    background:var(--accent); border-color:var(--accent); color:#fff;
+  }
+
+  h2{
+    font-size:13px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--muted); font-weight:600;
+    margin:44px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  p{margin:0 0 14px}
+  .lead{font-size:17px}
+  .thread{margin:0 0 16px}
+  .thread b{display:block; margin-bottom:2px}
+  .thread span{color:var(--muted); font-size:15.2px}
+
+  .pub{margin:0 0 18px}
+  .pub .t{font-weight:600}
+  .pub .a{font-size:14px; color:var(--muted); margin-top:1px}
+  .pub .v{font-size:14px; margin-top:2px}
+  .venue{font-weight:600}
+  .eq{font-size:13px; color:var(--muted); margin:-4px 0 18px}
+  ul.plain{list-style:none; padding:0; margin:0}
+  ul.plain li{margin:0 0 9px; font-size:15.2px}
+
+  .proj{display:flex; gap:14px; margin:0 0 16px}
+  .proj .n{flex:none; width:96px; font-weight:600}
+  .proj .d{color:var(--muted); font-size:15.2px}
+  @media (max-width:560px){
+    header{flex-direction:column; gap:18px}
+    .proj{flex-direction:column; gap:2px}
+    .proj .n{width:auto}
+  }
+  .soon{color:var(--muted); font-style:italic}
+  footer{margin-top:60px; padding-top:18px; border-top:1px solid var(--line);
+         font-size:13.5px; color:var(--muted)}
+  [data-lang]{display:none}
+  [data-lang].on{display:block}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <img src="assets/photo.jpg" alt="">
+  <div>
+    <h1>Sizhe Dang <span style="font-size:20px;color:var(--muted)">党思哲</span></h1>
+    <p class="role" data-lang="en">PhD student, School of Computer Science and Technology<br>Xi'an Jiaotong University</p>
+    <p class="role" data-lang="zh">西安交通大学 计算机科学与技术学院 博士生</p>
+    <p class="links">
+      <a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a>
+      <a href="https://github.com/DKmiyan">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=CdDUqI4AAAAJ">Google Scholar</a>
+    </p>
+  </div>
+</header>
+
+<div class="langbar">
+  <button id="b-en" aria-pressed="true"  onclick="setLang('en')">English</button>
+  <button id="b-zh" aria-pressed="false" onclick="setLang('zh')">中文</button>
+</div>
+
+<!-- ─────────────────────────── ENGLISH ─────────────────────────── -->
+<div data-lang="en" class="on">
+
+  <p class="lead">I work on the boundary between what should be delegated to models
+  and digital systems, and what should not — and on how that boundary moves.</p>
+
+  <p>Most of my engineering work is done in collaboration with models. Using them
+  closely is what makes the gaps concrete: some of those gaps became the tools
+  below, others became research questions.</p>
+
+  <h2>Research</h2>
+
+  <div class="thread"><b>Efficient LLM training and systems</b>
+    <span>The memory and communication cost of backpropagation dominates the training
+    budget long before FLOPs do. I work on zeroth-order optimization, second-order
+    information, and low-rank communication compression as ways around it.</span></div>
+
+  <div class="thread"><b>LLM harness and agent systems</b>
+    <span>The same model, wrapped in a structure that matches the task, has a different
+    capability boundary. I am interested in how far harness design can substitute for
+    model scale, and in how to measure that honestly.</span></div>
+
+  <div class="thread"><b>Reliable monitoring in high-stakes settings</b>
+    <span>Fairness and reliability criteria are usually imposed on the risk model; I argue
+    several of them belong at the monitoring layer instead. A related interest is the
+    division of labour between language models (semantics) and deterministic solvers
+    (numbers).</span></div>
+
+  <div class="thread"><b>Video and multimodal generation</b>
+    <span>Temporal consistency in video editing — the main line of my master's work.</span></div>
+
+  <h2>Publications</h2>
+  <p class="eq">* equal contribution &nbsp;·&nbsp; ✉ corresponding author</p>
+
+  <div class="pub">
+    <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
+    <div class="a">Sizhe Dang*, Yangyang Guo*, Yanjun Zhao*, Haishan Ye, Xiaodong Zheng, Guang Dai, Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2026</span> ·
+      <a href="https://arxiv.org/abs/2506.09034">arXiv</a> ·
+      <a href="https://github.com/DKmiyan/FZOO">code</a></div>
+  </div>
+
+  <div class="pub">
+    <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs — A Hessian-Informed Zeroth-Order Optimizer</div>
+    <div class="a">Yanjun Zhao*, Sizhe Dang*, Haishan Ye, Guang Dai, Yi Qian, Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2025</span> ·
+      <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+  </div>
+
+  <div class="pub">
+    <div class="t">VidEvo: Evolving Video Editing through Exhaustive Temporal Modeling</div>
+    <div class="a">Sizhe Dang, Huan Liu, Mengmeng Wang, Xin Lai, Guang Dai, Jingdong Wang</div>
+    <div class="v"><span class="venue">IJCAI 2025</span> ·
+      <a href="https://www.ijcai.org/proceedings/2025/99">proceedings</a></div>
+  </div>
+
+  <h2>Under review</h2>
+  <ul class="plain">
+    <li><b>ZOO:</b> A Unified Toolbox That Makes Zeroth-Order LLM Fine-Tuning Measurable</li>
+    <li><b>From O(mn) to O(r²):</b> Two-Sided Low-Rank Communication for Adam in Distributed Training</li>
+    <li><b>MedShard:</b> When Harness Engineering Substitutes for Model Scale in Structured Clinical Quality Control</li>
+    <li><b>From Safety Notices to Monitoring Policies:</b> Evidence-Grounded LLM Agents for Statistical Process Control</li>
+    <li><b>Conditional False-Alarm Parity:</b> A Monitoring-Fairness Framework for Risk-Adjusted Control Charts</li>
+    <li><b>ESSAM:</b> Competitive Evolution Strategies for Reinforcement Learning in Memory-Efficient LLM Fine-Tuning</li>
+    <li><b>Causal Storytelling:</b> Dual-Branch Contrastive Decoding for Text-Image Hallucination Mitigation</li>
+  </ul>
+
+  <h2>Selected co-authored</h2>
+  <ul class="plain">
+    <li>Deforming Videos to Masks: Flow Matching for Referring Video Segmentation — <b>ICLR 2026</b></li>
+    <li>AffordanceSAM: Segment Anything Once More in Affordance Grounding — <b>ACM MM 2026</b></li>
+    <li>BioTester: An AI-Driven Automated Testing Framework for Bioinformatics Software — <b>Briefings in Bioinformatics</b></li>
+    <li>Less is More: Esiformer for Time-Series Forecasting — <b>ICASSP 2025</b></li>
+  </ul>
+
+  <h2>Open source</h2>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
+    <div class="d">A unified toolbox for zeroth-order LLM fine-tuning. Eight published methods on
+    one code path, a multi-seed arena under equal tuning budget, and a true-gradient microscope
+    that scores any configuration against exact backpropagation.</div></div>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/FZOO">FZOO</a></div>
+    <div class="d">Reference implementation for the ICLR 2026 paper.</div></div>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/tmuxgo">tmuxgo</a></div>
+    <div class="d">A tmux session navigator in Go. One expandable tree over sessions, windows and
+    panes; session templates; directory-anchored sessions; popup mode. Single static binary,
+    no daemon, no config required.</div></div>
+
+  <h2>Notes</h2>
+  <p>Working notes on where models fall short in everyday engineering — the concrete
+  failures I keep running into, rather than the ones papers report.</p>
+  <p class="soon">In progress.</p>
+
+</div>
+
+<!-- ─────────────────────────── 中文 ─────────────────────────── -->
+<div data-lang="zh">
+
+  <p class="lead">我关注的问题是：哪些任务适合交由模型与数字系统完成、哪些尚不适合，
+  以及这条边界正在如何移动。</p>
+
+  <p>我的大部分工程工作都在与模型协同中完成。用得足够深，才能具体地看到现有方法与工具的
+  不足——其中一部分变成了下面的工具，另一部分变成了研究问题。</p>
+
+  <h2>研究方向</h2>
+
+  <div class="thread"><b>大模型高效训练与系统</b>
+    <span>在算力成为瓶颈之前，反向传播的显存与通信开销就已经占去了训练预算的大头。
+    我从零阶优化、二阶信息利用与低秩通信压缩几个方向绕开它。</span></div>
+
+  <div class="thread"><b>LLM Harness 与智能体系统</b>
+    <span>同一个模型，套上与任务结构匹配的外壳，能力边界就会移动。我关心外壳设计能在多大程度上
+    替代模型规模，以及如何诚实地度量这件事。</span></div>
+
+  <div class="thread"><b>高风险场景下的可靠监控</b>
+    <span>公平性与可靠性判据通常被加在风险模型上；我认为其中若干条应当下沉到监控层。
+    与之相关的是语言模型（负责语义）与确定性求解器（负责数值）之间的分工。</span></div>
+
+  <div class="thread"><b>视频与多模态生成</b>
+    <span>视频编辑中的时序一致性建模，硕士阶段的主线。</span></div>
+
+  <h2>论文</h2>
+  <p class="eq">* 共同一作 &nbsp;·&nbsp; ✉ 通讯作者</p>
+
+  <div class="pub">
+    <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
+    <div class="a">党思哲*，郭阳阳*，赵彦君*，叶海山，郑晓东，戴光，Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2026</span> ·
+      <a href="https://arxiv.org/abs/2506.09034">arXiv</a> ·
+      <a href="https://github.com/DKmiyan/FZOO">代码</a></div>
+  </div>
+
+  <div class="pub">
+    <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs</div>
+    <div class="a">赵彦君*，党思哲*，叶海山，戴光，钱屹，Ivor W. Tsang</div>
+    <div class="v"><span class="venue">ICLR 2025</span> ·
+      <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+  </div>
+
+  <div class="pub">
+    <div class="t">VidEvo: Evolving Video Editing through Exhaustive Temporal Modeling</div>
+    <div class="a">党思哲，刘欢，王蒙蒙，赖欣，戴光，王井东</div>
+    <div class="v"><span class="venue">IJCAI 2025</span> ·
+      <a href="https://www.ijcai.org/proceedings/2025/99">论文集</a></div>
+  </div>
+
+  <h2>在投</h2>
+  <ul class="plain">
+    <li>ZOO：零阶大模型微调的统一工具箱与测量框架</li>
+    <li>From O(mn) to O(r²)：分布式训练中 Adam 的双边低秩通信</li>
+    <li>MedShard：结构化临床质控中，外壳工程对模型规模的替代</li>
+    <li>From Safety Notices to Monitoring Policies：面向统计过程控制的证据接地 LLM 智能体</li>
+    <li>Conditional False-Alarm Parity：风险调整控制图的监控层公平性框架</li>
+    <li>ESSAM：显存高效大模型微调中的竞争式进化策略</li>
+    <li>Causal Storytelling：多图叙事中图文幻觉的双分支对比解码</li>
+  </ul>
+
+  <h2>合作论文（精选）</h2>
+  <ul class="plain">
+    <li>Deforming Videos to Masks: Flow Matching for Referring Video Segmentation — <b>ICLR 2026</b></li>
+    <li>AffordanceSAM: Segment Anything Once More in Affordance Grounding — <b>ACM MM 2026</b></li>
+    <li>BioTester: An AI-Driven Automated Testing Framework for Bioinformatics Software — <b>Briefings in Bioinformatics</b></li>
+    <li>Less is More: Esiformer for Time-Series Forecasting — <b>ICASSP 2025</b></li>
+  </ul>
+
+  <h2>开源</h2>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
+    <div class="d">零阶大模型微调的统一工具箱：八种已发表方法收敛到同一条代码路径，等调参预算下的
+    多种子竞技场，以及对照精确反传梯度打分的「真梯度显微镜」。</div></div>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/FZOO">FZOO</a></div>
+    <div class="d">ICLR 2026 论文的参考实现。</div></div>
+  <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/tmuxgo">tmuxgo</a></div>
+    <div class="d">Go 写的 tmux 会话导航器：单列可展开树、会话模板、目录锚定的新会话、popup 模式。
+    单个静态二进制，无守护进程，零配置可跑。</div></div>
+
+  <h2>随笔</h2>
+  <p>关于模型在日常工程中失效的具体位置的记录——是我反复撞到的那些，而不是论文里报告的那些。</p>
+  <p class="soon">整理中。</p>
+
+</div>
+
+<footer>
+  <span data-lang="en" class="on">Last updated: August 2026</span>
+  <span data-lang="zh">更新于 2026 年 8 月</span>
+</footer>
+
+</div>
+
+<script>
+function setLang(l){
+  document.documentElement.lang = (l==='zh') ? 'zh-CN' : 'en';
+  document.querySelectorAll('[data-lang]').forEach(function(el){
+    el.classList.toggle('on', el.getAttribute('data-lang')===l);
+  });
+  document.getElementById('b-en').setAttribute('aria-pressed', l==='en');
+  document.getElementById('b-zh').setAttribute('aria-pressed', l==='zh');
+  try{ localStorage.setItem('lang', l); }catch(e){}
+}
+(function(){
+  var saved = null;
+  try{ saved = localStorage.getItem('lang'); }catch(e){}
+  var l = saved || ((navigator.language||'').toLowerCase().indexOf('zh')===0 ? 'zh' : 'en');
+  setLang(l);
+})();
+</script>
+</body>
+</html>
