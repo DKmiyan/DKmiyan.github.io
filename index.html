@@ -26,7 +26,7 @@
   a:hover{text-decoration:underline}
 
   header{display:flex; gap:28px; align-items:flex-start; margin-bottom:14px}
-  header img{width:112px; height:150px; object-fit:cover; border-radius:4px; flex:none}
+  header img{width:108px; height:137px; object-fit:cover; border-radius:4px; flex:none}
   h1{font-size:30px; margin:0 0 6px; letter-spacing:.01em}
   .role{color:var(--muted); margin:0 0 10px}
   .links{font-size:14.5px; color:var(--muted)}
@@ -58,6 +58,8 @@
   .pub .a{font-size:14px; color:var(--muted); margin-top:1px}
   .pub .v{font-size:14px; margin-top:2px}
   .venue{font-weight:600}
+  .ok{color:#2e7d5b; font-weight:600}
+  @media (prefers-color-scheme: dark){ .ok{color:#68c79b} }
   .eq{font-size:13px; color:var(--muted); margin:-4px 0 18px}
   .year{font-size:13px; font-weight:600; letter-spacing:.08em; color:var(--muted);
         margin:26px 0 12px}
@@ -145,80 +147,102 @@
   <div class="thread"><b>Power systems</b>
     <span>Large models under the operational constraints of the grid.</span></div>
 
-  <p>Happy to talk with anyone working in either domain, or interested in the questions
-  above — <a href="mailto:sizhe_dang@outlook.com">feel free to reach out</a>.</p>
 
   <h2>Publications</h2>
-  <p class="eq">* equal contribution &nbsp;·&nbsp; ✉ corresponding author</p>
+  <p class="eq">* equal contribution &nbsp;·&nbsp; ✉ corresponding author &nbsp;·&nbsp; entries without a venue are under submission</p>
 
   <div class="year">2026</div>
   <div class="pub">
     <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
     <div class="a"><b>Sizhe Dang</b>*, Yangyang Guo*, Yanjun Zhao*, Haishan Ye, Xiaodong Zheng, Guang Dai, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
   </div>
   <div class="pub">
     <div class="t">Deforming Videos to Masks: Flow Matching for Referring Video Segmentation</div>
     <div class="a">Zanyi Wang, Dengyang Jiang, Liuzhuozheng Li, <b>Sizhe Dang</b>, Chengzu Li, Harry Yang, Guang Dai, Mengmeng Wang, Jingdong Wang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">AffordanceSAM: Segment Anything Once More in Affordance Grounding</div>
     <div class="a">Dengyang Jiang, Zanyi Wang, Hengzhuang Li, <b>Sizhe Dang</b>, Teli Ma, Wei Wei, Guang Dai, Lei Zhang, Harry Yang, Mengmeng Wang</div>
-    <div class="v"><span class="venue">ACM MM 2026</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
+    <div class="v"><span class="venue">ACM MM 2026</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">BioTester: An AI-Driven Automated Testing Framework for Identifying Potential Quality Risks in Bioinformatics Software</div>
     <div class="a">Xin Lian, Jiayin Wang, <b>Sizhe Dang</b>, Tianxiang Xu</div>
-    <div class="v"><span class="venue">Briefings in Bioinformatics</span></div>
+    <div class="v"><span class="venue">Briefings in Bioinformatics</span> · <span class="ok">accepted</span></div>
+  </div>
+  <div class="pub">
+    <div class="t">ZOO: A Unified Toolbox That Makes Zeroth-Order LLM Fine-Tuning Measurable</div>
+    <div class="a"><b>Sizhe Dang</b>, Yuqian Liu, Xin Lai, Xiaodong Zheng</div>
+    <div class="v"><a href="https://github.com/DKmiyan/zookit">code</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">From O(mn) to O(r²): Two-Sided Low-Rank Communication for Adam in Distributed Training</div>
+    <div class="a"><b>Sizhe Dang</b>*, Jiaqi Shao*, Xiaodong Zheng, Zhishen Sun, Guang Dai, Yan Song, Haishan Ye</div>
+  </div>
+  <div class="pub">
+    <div class="t">MedShard: When Harness Engineering Substitutes for Model Scale in Structured Clinical Quality Control</div>
+    <div class="a"><b>Sizhe Dang</b>, Yuqian Liu, Ruifei Xie, Bing Xia, Jianping Hou, Xin Lai</div>
+  </div>
+  <div class="pub">
+    <div class="t">From Safety Notices to Monitoring Policies: Evidence-Grounded LLM Agents for Statistical Process Control</div>
+    <div class="a"><b>Sizhe Dang</b>, Xin Lai, Yifei Li, Xiaodong Zheng</div>
+  </div>
+  <div class="pub">
+    <div class="t">Conditional False-Alarm Parity: A Monitoring-Fairness Framework for Risk-Adjusted Control Charts</div>
+    <div class="a"><b>Sizhe Dang</b>, Yifei Li, Xin Lai, Jiayin Wang</div>
+  </div>
+  <div class="pub">
+    <div class="t">ESSAM: A Novel Competitive Evolution Strategies Approach to Reinforcement Learning for Memory-Efficient LLM Fine-Tuning</div>
+    <div class="a">Zhishen Sun*, <b>Sizhe Dang</b>*, Guang Dai, Haishan Ye</div>
+  </div>
+  <div class="pub">
+    <div class="t">Causal Storytelling: Dual-Branch Contrastive Decoding for Text-Image Hallucination Mitigation in Multi-Image Story</div>
+    <div class="a">Qi Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Jun Chen</div>
+  </div>
+  <div class="pub">
+    <div class="t">LoSA-LLM: LLM-Grounded Low-Rank Site Alignment for Federated rs-fMRI Neurodevelopmental Disorder Diagnosis</div>
+    <div class="a">Qi Zhao, Guang Dai, Haishan Ye, <b>Sizhe Dang</b>, Zhishen Sun, Jun Chen</div>
+  </div>
+  <div class="pub">
+    <div class="t">Do Papers Tell the Whole Story? A Benchmark and Framework for Uncovering Hidden Implementation Gaps in Bioinformatics</div>
+    <div class="a">Tianxiang Xu, Xiaoyan Zhu, Xin Lai, <b>Sizhe Dang</b>, Xin Lian, Hangyu Cheng, Jiayin Wang</div>
+    <div class="v"><a href="https://arxiv.org/abs/2603.22018">arXiv</a></div>
   </div>
   <div class="year">2025</div>
   <div class="pub">
     <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs — A Hessian-Informed Zeroth-Order Optimizer</div>
     <div class="a">Yanjun Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Yi Qian, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2025</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+    <div class="v"><span class="venue">ICLR 2025</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">VidEvo: Evolving Video Editing through Exhaustive Temporal Modeling</div>
     <div class="a"><b>Sizhe Dang</b>, Huan Liu, Mengmeng Wang, Xin Lai, Guang Dai, Jingdong Wang</div>
-    <div class="v"><span class="venue">IJCAI 2025</span> · <a href="https://www.ijcai.org/proceedings/2025/99">proceedings</a></div>
+    <div class="v"><span class="venue">IJCAI 2025</span> · <span class="ok">accepted</span> · <a href="https://www.ijcai.org/proceedings/2025/99">proceedings</a></div>
   </div>
   <div class="pub">
     <div class="t">Less is More: Embracing Sparsity and Interpolation with Esiformer for Time-Series Forecasting</div>
     <div class="a">Yangyang Guo, Yanjun Zhao, <b>Sizhe Dang</b>, Tian Zhou, Liang Sun, Yi Qian</div>
-    <div class="v"><span class="venue">ICASSP 2025</span> · <a href="https://arxiv.org/abs/2410.05726">arXiv</a></div>
+    <div class="v"><span class="venue">ICASSP 2025</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2410.05726">arXiv</a></div>
   </div>
   <div class="year">2024</div>
   <div class="pub">
     <div class="t">Generating Action-Conditioned Prompts for Open-Vocabulary Video Action Recognition</div>
     <div class="a">Chengyou Jia, Minnan Luo, Xiaojun Chang, Zhuohang Dang, Mingfei Han, Mengmeng Wang, Guang Dai, <b>Sizhe Dang</b>, Jingdong Wang</div>
-    <div class="v"><span class="venue">ACM MM 2024</span> · <a href="https://arxiv.org/abs/2312.02226">arXiv</a></div>
+    <div class="v"><span class="venue">ACM MM 2024</span> · <span class="ok">accepted</span> · <a href="https://arxiv.org/abs/2312.02226">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">A Matrix Factorization Approach Integrating Multiple Factors for Recommender Systems</div>
     <div class="a">Li Ma, Di Wang, <b>Sizhe Dang</b><sup>✉</sup></div>
-    <div class="v"><span class="venue">ICEC 2024 · Best Paper Award</span></div>
+    <div class="v"><span class="venue">ICEC 2024 · Best Paper Award</span> · <span class="ok">accepted</span></div>
   </div>
   <div class="year">2023</div>
   <div class="pub">
     <div class="t">Spatially-Aware Human-Object Interaction Detection with Cross-Modal Enhancement</div>
     <div class="a">Gaowen Liu, Huan Liu, Caixia Yan, Yuyang Guo, Rui Li, <b>Sizhe Dang</b></div>
-    <div class="v"><span class="venue">ICONIP 2023</span></div>
+    <div class="v"><span class="venue">ICONIP 2023</span> · <span class="ok">accepted</span></div>
   </div>
-
-  <h2>Under submission</h2>
-  <p class="eq">Venues omitted while under review.</p>
-  <ul class="plain">
-    <li><b>ZOO: A Unified Toolbox That Makes Zeroth-Order LLM Fine-Tuning Measurable</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Yuqian Liu, Xin Lai, Xiaodong Zheng</span></li>
-    <li><b>From O(mn) to O(r²): Two-Sided Low-Rank Communication for Adam in Distributed Training</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>*, Jiaqi Shao*, Xiaodong Zheng, Zhishen Sun, Guang Dai, Yan Song, Haishan Ye</span></li>
-    <li><b>MedShard: When Harness Engineering Substitutes for Model Scale in Structured Clinical Quality Control</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Yuqian Liu, Ruifei Xie, Bing Xia, Jianping Hou, Xin Lai</span></li>
-    <li><b>From Safety Notices to Monitoring Policies: Evidence-Grounded LLM Agents for Statistical Process Control</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Xin Lai, Yifei Li, Xiaodong Zheng</span></li>
-    <li><b>Conditional False-Alarm Parity: A Monitoring-Fairness Framework for Risk-Adjusted Control Charts</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Yifei Li, Xin Lai, Jiayin Wang</span></li>
-    <li><b>ESSAM: A Novel Competitive Evolution Strategies Approach to Reinforcement Learning for Memory-Efficient LLM Fine-Tuning</b><br><span style="color:var(--muted);font-size:14px">Zhishen Sun*, <b>Sizhe Dang</b>*, Guang Dai, Haishan Ye</span></li>
-    <li><b>Causal Storytelling: Dual-Branch Contrastive Decoding for Text-Image Hallucination Mitigation in Multi-Image Story</b><br><span style="color:var(--muted);font-size:14px">Qi Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Jun Chen</span></li>
-    <li><b>LoSA-LLM: LLM-Grounded Low-Rank Site Alignment for Federated rs-fMRI Neurodevelopmental Disorder Diagnosis</b><br><span style="color:var(--muted);font-size:14px">Qi Zhao, Guang Dai, Haishan Ye, <b>Sizhe Dang</b>, Zhishen Sun, Jun Chen</span></li>
-    <li><b>Do Papers Tell the Whole Story? A Benchmark and Framework for Uncovering Hidden Implementation Gaps in Bioinformatics</b><br><span style="color:var(--muted);font-size:14px">Tianxiang Xu, Xiaoyan Zhu, Xin Lai, <b>Sizhe Dang</b>, Xin Lian, Hangyu Cheng, Jiayin Wang</span></li>
-  </ul>
 
   <h2>Open source</h2>
   <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
@@ -231,6 +255,16 @@
     <div class="d">A tmux session navigator in Go. One expandable tree over sessions, windows and
     panes; session templates; directory-anchored sessions; popup mode. Single static binary,
     no daemon, no config required.</div></div>
+
+  <h2>Collaboration</h2>
+
+  <p>I am open to collaboration on both sides of this work — <b>academic</b>: the research
+  questions above, joint work on efficient training, harness design, or monitoring
+  reliability; and <b>applied</b>: deployments in healthcare and power systems, where I
+  already work with several groups.</p>
+
+  <p>If any of it overlaps with what you are doing, I would be glad to talk.
+  <a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a></p>
 
   <h2>Notes</h2>
   <p>Working notes on where models fall short in everyday engineering — the concrete
@@ -276,80 +310,102 @@
   <div class="thread"><b>电力系统 <span style="font-weight:400;color:var(--muted)">Power Systems</span></b>
     <span>电网真实运行约束下的大模型应用。</span></div>
 
-  <p>欢迎这两个方向的同行，或者对上面这些问题感兴趣的朋友
-  <a href="mailto:sizhe_dang@outlook.com">随时交流</a>。</p>
 
   <h2>论文 · Publications</h2>
-  <p class="eq">* 共同一作 &nbsp;·&nbsp; ✉ 通讯作者</p>
+  <p class="eq">* 共同一作 &nbsp;·&nbsp; ✉ 通讯作者 &nbsp;·&nbsp; 未标注去向者为在投</p>
 
   <div class="year">2026</div>
   <div class="pub">
     <div class="t">FZOO: Fast Zeroth-Order Optimizer for Fine-Tuning Large Language Models towards Adam-Scale Speed</div>
     <div class="a"><b>Sizhe Dang</b>*, Yangyang Guo*, Yanjun Zhao*, Haishan Ye, Xiaodong Zheng, Guang Dai, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2506.09034">arXiv</a> · <a href="https://github.com/DKmiyan/FZOO">code</a></div>
   </div>
   <div class="pub">
     <div class="t">Deforming Videos to Masks: Flow Matching for Referring Video Segmentation</div>
     <div class="a">Zanyi Wang, Dengyang Jiang, Liuzhuozheng Li, <b>Sizhe Dang</b>, Chengzu Li, Harry Yang, Guang Dai, Mengmeng Wang, Jingdong Wang</div>
-    <div class="v"><span class="venue">ICLR 2026</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
+    <div class="v"><span class="venue">ICLR 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2510.06139">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">AffordanceSAM: Segment Anything Once More in Affordance Grounding</div>
     <div class="a">Dengyang Jiang, Zanyi Wang, Hengzhuang Li, <b>Sizhe Dang</b>, Teli Ma, Wei Wei, Guang Dai, Lei Zhang, Harry Yang, Mengmeng Wang</div>
-    <div class="v"><span class="venue">ACM MM 2026</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
+    <div class="v"><span class="venue">ACM MM 2026</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2504.15650">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">BioTester: An AI-Driven Automated Testing Framework for Identifying Potential Quality Risks in Bioinformatics Software</div>
     <div class="a">Xin Lian, Jiayin Wang, <b>Sizhe Dang</b>, Tianxiang Xu</div>
-    <div class="v"><span class="venue">Briefings in Bioinformatics</span></div>
+    <div class="v"><span class="venue">Briefings in Bioinformatics</span> · <span class="ok">已录用</span></div>
+  </div>
+  <div class="pub">
+    <div class="t">ZOO: A Unified Toolbox That Makes Zeroth-Order LLM Fine-Tuning Measurable</div>
+    <div class="a"><b>Sizhe Dang</b>, Yuqian Liu, Xin Lai, Xiaodong Zheng</div>
+    <div class="v"><a href="https://github.com/DKmiyan/zookit">code</a></div>
+  </div>
+  <div class="pub">
+    <div class="t">From O(mn) to O(r²): Two-Sided Low-Rank Communication for Adam in Distributed Training</div>
+    <div class="a"><b>Sizhe Dang</b>*, Jiaqi Shao*, Xiaodong Zheng, Zhishen Sun, Guang Dai, Yan Song, Haishan Ye</div>
+  </div>
+  <div class="pub">
+    <div class="t">MedShard: When Harness Engineering Substitutes for Model Scale in Structured Clinical Quality Control</div>
+    <div class="a"><b>Sizhe Dang</b>, Yuqian Liu, Ruifei Xie, Bing Xia, Jianping Hou, Xin Lai</div>
+  </div>
+  <div class="pub">
+    <div class="t">From Safety Notices to Monitoring Policies: Evidence-Grounded LLM Agents for Statistical Process Control</div>
+    <div class="a"><b>Sizhe Dang</b>, Xin Lai, Yifei Li, Xiaodong Zheng</div>
+  </div>
+  <div class="pub">
+    <div class="t">Conditional False-Alarm Parity: A Monitoring-Fairness Framework for Risk-Adjusted Control Charts</div>
+    <div class="a"><b>Sizhe Dang</b>, Yifei Li, Xin Lai, Jiayin Wang</div>
+  </div>
+  <div class="pub">
+    <div class="t">ESSAM: A Novel Competitive Evolution Strategies Approach to Reinforcement Learning for Memory-Efficient LLM Fine-Tuning</div>
+    <div class="a">Zhishen Sun*, <b>Sizhe Dang</b>*, Guang Dai, Haishan Ye</div>
+  </div>
+  <div class="pub">
+    <div class="t">Causal Storytelling: Dual-Branch Contrastive Decoding for Text-Image Hallucination Mitigation in Multi-Image Story</div>
+    <div class="a">Qi Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Jun Chen</div>
+  </div>
+  <div class="pub">
+    <div class="t">LoSA-LLM: LLM-Grounded Low-Rank Site Alignment for Federated rs-fMRI Neurodevelopmental Disorder Diagnosis</div>
+    <div class="a">Qi Zhao, Guang Dai, Haishan Ye, <b>Sizhe Dang</b>, Zhishen Sun, Jun Chen</div>
+  </div>
+  <div class="pub">
+    <div class="t">Do Papers Tell the Whole Story? A Benchmark and Framework for Uncovering Hidden Implementation Gaps in Bioinformatics</div>
+    <div class="a">Tianxiang Xu, Xiaoyan Zhu, Xin Lai, <b>Sizhe Dang</b>, Xin Lian, Hangyu Cheng, Jiayin Wang</div>
+    <div class="v"><a href="https://arxiv.org/abs/2603.22018">arXiv</a></div>
   </div>
   <div class="year">2025</div>
   <div class="pub">
     <div class="t">HiZOO: Second-Order Fine-Tuning without Pain for LLMs — A Hessian-Informed Zeroth-Order Optimizer</div>
     <div class="a">Yanjun Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Yi Qian, Ivor W. Tsang</div>
-    <div class="v"><span class="venue">ICLR 2025</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
+    <div class="v"><span class="venue">ICLR 2025</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2402.15173">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">VidEvo: Evolving Video Editing through Exhaustive Temporal Modeling</div>
     <div class="a"><b>Sizhe Dang</b>, Huan Liu, Mengmeng Wang, Xin Lai, Guang Dai, Jingdong Wang</div>
-    <div class="v"><span class="venue">IJCAI 2025</span> · <a href="https://www.ijcai.org/proceedings/2025/99">proceedings</a></div>
+    <div class="v"><span class="venue">IJCAI 2025</span> · <span class="ok">已录用</span> · <a href="https://www.ijcai.org/proceedings/2025/99">proceedings</a></div>
   </div>
   <div class="pub">
     <div class="t">Less is More: Embracing Sparsity and Interpolation with Esiformer for Time-Series Forecasting</div>
     <div class="a">Yangyang Guo, Yanjun Zhao, <b>Sizhe Dang</b>, Tian Zhou, Liang Sun, Yi Qian</div>
-    <div class="v"><span class="venue">ICASSP 2025</span> · <a href="https://arxiv.org/abs/2410.05726">arXiv</a></div>
+    <div class="v"><span class="venue">ICASSP 2025</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2410.05726">arXiv</a></div>
   </div>
   <div class="year">2024</div>
   <div class="pub">
     <div class="t">Generating Action-Conditioned Prompts for Open-Vocabulary Video Action Recognition</div>
     <div class="a">Chengyou Jia, Minnan Luo, Xiaojun Chang, Zhuohang Dang, Mingfei Han, Mengmeng Wang, Guang Dai, <b>Sizhe Dang</b>, Jingdong Wang</div>
-    <div class="v"><span class="venue">ACM MM 2024</span> · <a href="https://arxiv.org/abs/2312.02226">arXiv</a></div>
+    <div class="v"><span class="venue">ACM MM 2024</span> · <span class="ok">已录用</span> · <a href="https://arxiv.org/abs/2312.02226">arXiv</a></div>
   </div>
   <div class="pub">
     <div class="t">A Matrix Factorization Approach Integrating Multiple Factors for Recommender Systems</div>
     <div class="a">Li Ma, Di Wang, <b>Sizhe Dang</b><sup>✉</sup></div>
-    <div class="v"><span class="venue">ICEC 2024 · 最佳论文奖</span></div>
+    <div class="v"><span class="venue">ICEC 2024 · 最佳论文奖</span> · <span class="ok">已录用</span></div>
   </div>
   <div class="year">2023</div>
   <div class="pub">
     <div class="t">Spatially-Aware Human-Object Interaction Detection with Cross-Modal Enhancement</div>
     <div class="a">Gaowen Liu, Huan Liu, Caixia Yan, Yuyang Guo, Rui Li, <b>Sizhe Dang</b></div>
-    <div class="v"><span class="venue">ICONIP 2023</span></div>
+    <div class="v"><span class="venue">ICONIP 2023</span> · <span class="ok">已录用</span></div>
   </div>
-
-  <h2>在投 · Under Submission</h2>
-  <p class="eq">评审期间不列投稿去向。</p>
-  <ul class="plain">
-    <li><b>ZOO: A Unified Toolbox That Makes Zeroth-Order LLM Fine-Tuning Measurable</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Yuqian Liu, Xin Lai, Xiaodong Zheng</span></li>
-    <li><b>From O(mn) to O(r²): Two-Sided Low-Rank Communication for Adam in Distributed Training</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>*, Jiaqi Shao*, Xiaodong Zheng, Zhishen Sun, Guang Dai, Yan Song, Haishan Ye</span></li>
-    <li><b>MedShard: When Harness Engineering Substitutes for Model Scale in Structured Clinical Quality Control</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Yuqian Liu, Ruifei Xie, Bing Xia, Jianping Hou, Xin Lai</span></li>
-    <li><b>From Safety Notices to Monitoring Policies: Evidence-Grounded LLM Agents for Statistical Process Control</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Xin Lai, Yifei Li, Xiaodong Zheng</span></li>
-    <li><b>Conditional False-Alarm Parity: A Monitoring-Fairness Framework for Risk-Adjusted Control Charts</b><br><span style="color:var(--muted);font-size:14px"><b>Sizhe Dang</b>, Yifei Li, Xin Lai, Jiayin Wang</span></li>
-    <li><b>ESSAM: A Novel Competitive Evolution Strategies Approach to Reinforcement Learning for Memory-Efficient LLM Fine-Tuning</b><br><span style="color:var(--muted);font-size:14px">Zhishen Sun*, <b>Sizhe Dang</b>*, Guang Dai, Haishan Ye</span></li>
-    <li><b>Causal Storytelling: Dual-Branch Contrastive Decoding for Text-Image Hallucination Mitigation in Multi-Image Story</b><br><span style="color:var(--muted);font-size:14px">Qi Zhao*, <b>Sizhe Dang</b>*, Haishan Ye, Guang Dai, Jun Chen</span></li>
-    <li><b>LoSA-LLM: LLM-Grounded Low-Rank Site Alignment for Federated rs-fMRI Neurodevelopmental Disorder Diagnosis</b><br><span style="color:var(--muted);font-size:14px">Qi Zhao, Guang Dai, Haishan Ye, <b>Sizhe Dang</b>, Zhishen Sun, Jun Chen</span></li>
-    <li><b>Do Papers Tell the Whole Story? A Benchmark and Framework for Uncovering Hidden Implementation Gaps in Bioinformatics</b><br><span style="color:var(--muted);font-size:14px">Tianxiang Xu, Xiaoyan Zhu, Xin Lai, <b>Sizhe Dang</b>, Xin Lian, Hangyu Cheng, Jiayin Wang</span></li>
-  </ul>
 
   <h2>开源 · Open Source</h2>
   <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
@@ -360,6 +416,15 @@
   <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/tmuxgo">tmuxgo</a></div>
     <div class="d">Go 写的 tmux 会话导航器：单列可展开树、会话模板、目录锚定的新会话、popup 模式。
     单个静态二进制，无守护进程，零配置可跑。</div></div>
+
+  <h2>合作 · Collaboration</h2>
+
+  <p>两侧的合作我都欢迎——<b>学术侧</b>：上面那些研究问题，高效训练、harness 设计、
+  监控可靠性方向的联合工作；<b>落地侧</b>：医疗与电力系统的真实场景，这两个垂域我已经
+  和若干团队在合作。</p>
+
+  <p>如果和你正在做的事情有交集，很愿意聊聊。
+  <a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a></p>
 
   <h2>随笔</h2>
   <p>关于模型在日常工程中失效的具体位置的记录——是我反复撞到的那些，而不是论文里报告的那些。</p>
