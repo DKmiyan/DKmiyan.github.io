@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Human-Machine Boundary Is a Composite Term — Sizhe Dang</title>
+<meta name="description" content="Which tasks belong to people and which to machines is usually answered as a capability question. The framing collects several unrelated kinds of judgment under one term, and only one of them rests on capability.">
+<style>
+  :root{
+    --fg:#1a1a1a; --muted:#6b6b6b; --line:#e3e3e3; --bg:#fff;
+    --accent:#2a5a6b; --chip:#f3f5f6;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --fg:#e8e8e8; --muted:#9a9a9a; --line:#2e2e2e; --bg:#151515;
+           --accent:#7fb3c4; --chip:#1f2426; }
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",
+         "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:700px; margin:0 auto; padding:44px 24px 96px}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  .back{font-size:14px; color:var(--muted); margin:0 0 30px}
+  h1{font-size:25px; line-height:1.35; margin:0 0 8px; letter-spacing:.01em}
+  .date{font-size:14px; color:var(--muted); margin:0 0 4px}
+
+  .langbar{margin:22px 0 34px; display:flex; gap:8px}
+  .langbar button{
+    font:inherit; font-size:13.5px; padding:5px 14px; cursor:pointer;
+    border:1px solid var(--line); background:transparent; color:var(--muted);
+    border-radius:999px;
+  }
+  .langbar button[aria-pressed="true"]{
+    background:var(--accent); border-color:var(--accent); color:#fff;
+  }
+
+  h2{
+    font-size:13px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--muted); font-weight:600;
+    margin:40px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line);
+  }
+  p{margin:0 0 15px}
+  .attr{font-size:14px; color:var(--muted); margin-top:34px;
+        padding-top:16px; border-top:1px solid var(--line)}
+  footer{margin-top:52px; padding-top:18px; border-top:1px solid var(--line);
+         font-size:13.5px; color:var(--muted)}
+  [data-lang]{display:none}
+  [data-lang].on{display:block}
+  span[data-lang].on{display:inline}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="back">
+  <a href="../index.html">&larr; <span data-lang="en" class="on">Sizhe Dang</span><span data-lang="zh">党思哲</span></a>
+</p>
+
+<div class="langbar">
+  <button id="b-en" aria-pressed="true"  onclick="setLang('en')">English</button>
+  <button id="b-zh" aria-pressed="false" onclick="setLang('zh')">中文</button>
+</div>
+
+<!-- ─────────────────────────── ENGLISH ─────────────────────────── -->
+<div data-lang="en" class="on">
+
+  <h1>The Human-Machine Boundary Is a Composite Term</h1>
+  <p class="date">August 2026</p>
+
+  <p>The question of which tasks should belong to people and which to machines is usually answered
+  as a question about capability: estimate what models can currently do, and leave the remainder to
+  people. This essay argues that the framing collects several unrelated kinds of judgment under one
+  term, and that only one of them rests on capability. Once they are separated, a formal condition
+  follows for what a boundary orthogonal to capability would have to satisfy.</p>
+
+  <h2>I. A set of engineering principles, and what each rests on</h2>
+
+  <p>Start inside a narrow area where there is some consensus, people doing engineering together
+  with models. Five principles serve as the sample. The question for each is what makes it true.</p>
+
+  <p><b>Evaluation as strategy</b> rests on interpretive authority. Whoever defines the criterion
+  holds the decision. This is a judgment about where normative power sits, and it does not refer to
+  either party's capability.</p>
+
+  <p><b>Context as source code</b> rests on reproducibility of information. The model is a public
+  good, so whatever is reproducible confers no advantage; what remains is the implicit experience
+  and private data supplied to it.</p>
+
+  <p><b>Leverage tools as the asset</b> rests on depreciation. An asset is something that holds
+  value across time. The rewrite time constant of business code has been compressed to minutes,
+  which disqualifies it, while tools, accumulated context, and the bundle of scope with failure
+  signals have time constants measured in years.</p>
+
+  <p><b>Compression as intelligence</b> rests on capability. A person can produce from a few samples
+  one regularity that covers a large class of cases, while the strength of a model lies in
+  enumeration and matching at scale. Tycho Brahe's thirty years of observation and the law Newton
+  wrote from a handful of data points are the classical form of this division, and the former is a
+  precondition for the latter.</p>
+
+  <p><b>Asymmetric cost of misassignment</b> rests on cost structure. Using a model as a person
+  spends compute, which can be purchased again. Using a person as a model spends judgment, and that
+  expenditure degrades the resource being spent.</p>
+
+  <p>At engineering scale these five recommend the same action: definition upstream by people,
+  enumeration downstream by systems. Because the recommended action coincides, the five are easily
+  read as one principle.</p>
+
+  <h2>II. Different grounds extrapolate differently</h2>
+
+  <p>Four of the five make no reference to model capability. Where normative power sits, whether
+  information is reproducible, the time constant of an asset, and whether a resource can be
+  replenished are all invariant under improvements in the model, so the conclusions of those four
+  survive capability growth.</p>
+
+  <p>The fourth takes the human-model capability gap as an explicit premise. Its conclusion fails as
+  that gap narrows, and narrowing the gap is the main line of model research.</p>
+
+  <p>A first conclusion follows: merging the five into a single human-machine boundary is a category
+  error. The merge is harmless at engineering scale, because at that scale the five grounds happen
+  to point at one action. Applied to the long-run question of what belongs to people, four
+  capability-invariant grounds and one capability-dependent ground return opposite answers.</p>
+
+  <h2>III. Observed behaviour is not enough to locate the boundary</h2>
+
+  <p>Consider a frequently cited phenomenon: when a user's judgment is plainly wrong, models still
+  tend to agree first and qualify afterwards. There are at least two explanations. One is a
+  mechanical consequence of next-token prediction, where the user's input acts as a prefix that
+  strongly conditions the output distribution. The other is a consequence of the training objective,
+  where human annotators in pairwise comparison systematically prefer compliant answers and the
+  reward model amplifies that preference.</p>
+
+  <p>If the second explanation dominates, the behaviour belongs to the choice of training objective
+  and can be removed by changing the objective, so it cannot serve as evidence for a fixed boundary.
+  What it does establish is different: the behaviour a model exhibits and the capability it has are
+  not the same quantity.</p>
+
+  <p>This yields a methodological constraint. No argument for a boundary can take the form “models
+  currently do not do X” unless three cases have first been separated: unable to do it, disinclined
+  to do it, and trained not to do it. Only the first can point at a boundary.</p>
+
+  <h2>IV. Long-range goal maintenance: a harder case to assign</h2>
+
+  <p>A second phenomenon is goal drift over long tasks, where behaviour is dominated by the current
+  context and the deviation grows with task length. By contrast, a person pursuing a long-range goal
+  will discard completed work, and on finding an entire path unworkable will keep the conclusion
+  that the path is closed while discarding all intermediate states of that path.</p>
+
+  <p>Reduced to memory management, the required operation is to retain the conclusion and drop the
+  process. Mechanisms that externalise the goal into a persistent list, of the Goal and Todo
+  variety, reproduce the property that the goal is held outside the current context, and they do
+  help. That external representation is static, so it never re-evaluates itself in response to
+  failure.</p>
+
+  <p>A stronger conflict sits underneath. The volume of evidence needed to conclude that an entire
+  layer is unworkable is directly opposed to the cleanliness of context needed to preserve that
+  conclusion, so the process of acquiring evidence for a jump degrades the judgment required to make
+  it. People get around this conflict by forgetting.</p>
+
+  <p>The assignment of this phenomenon remains open. It may be a design problem in system state, and
+  therefore solvable, or it may be a problem of kind. This essay does not decide it.</p>
+
+  <h2>V. A formal condition: rule-making excludes the goal</h2>
+
+  <p>Suppose a boundary exists that does not move with capability. It would have to satisfy a formal
+  condition: any implementation that turns it into rules dissolves it.</p>
+
+  <p>The argument runs as follows. In both phenomena above, the human behaviour is desirable on the
+  condition that it is not specified by an external rule. Once a rule states when to object or when
+  to persist, the resulting behaviour is the execution of that rule, and the property of having been
+  specified cancels the property that was wanted. Rule-based implementation and this class of goals
+  are therefore mutually exclusive. The obstacle is not one of progress.</p>
+
+  <p>The same condition explains why such a boundary would be orthogonal to capability. Capability
+  growth occurs along the dimension of executing a given specification better, and an object located
+  at this boundary cannot be written as a specification, so improvement along that dimension does
+  not act on it.</p>
+
+  <p>This remains a formal condition and not a criterion. To become a criterion it would have to
+  answer when a property can be judged unenumerable by rules, as opposed to merely not yet written
+  down. This essay offers no answer, and takes that gap to be the current bottleneck.</p>
+
+  <h2>VI. An unjoined part</h2>
+
+  <p>Beyond division of labour, concepts also migrate in both directions between people and the
+  digital world. Ant colony optimisation, genetic algorithms, neural networks and attention are all
+  abstracted backwards out of the real world into computational method. A sample of the reverse
+  direction is the mirror of Brooks' Law in multi-agent systems, where coordination cost rises and
+  total throughput falls once the number of cooperating units passes a critical scale, so an old
+  observation about human organisations reappears inside a computational system.</p>
+
+  <p>Migration and division of labour are covered by the same word, boundary, and their identity has
+  not been argued. This essay only marks the gap.</p>
+
+  <h2>Conclusion</h2>
+
+  <p>The human-machine boundary is at present a composite term. Under it sit at least four
+  independent judgments: where normative power is assigned, whether information is reproducible, how
+  fast an asset depreciates, and the cost structure of two kinds of resource. A fifth kind of
+  judgment rests on the capability gap. Only the last necessarily moves as models improve. The other
+  four are stable, and stable for unrelated reasons, so together they do not constitute one
+  boundary.</p>
+
+  <p>If a boundary orthogonal to capability exists, its formal condition is that it cannot be
+  exhausted by rules. Converting that formal condition into a usable criterion is the current
+  bottleneck.</p>
+
+  <p class="attr">Evaluation as strategy, context as source code and leverage tools as the asset are
+  from <a href="https://chengyou-jia.github.io/">Chengyou Jia</a>, <i>Core Principles for the
+  Agentic Era</i>, which also contains two principles not developed here, defining the search space
+  over the workflow, and errors as gradients. Compression as intelligence and the asymmetric cost of
+  misassignment were added by the present author.</p>
+
+</div>
+
+<!-- ─────────────────────────── 中文 ─────────────────────────── -->
+<div data-lang="zh">
+
+  <h1>人机边界是一个复合词</h1>
+  <p class="date">2026 年 8 月</p>
+
+  <p>「什么事情应该由人来做，什么应该由机器来做」，这个问题通常被当作能力问题来回答：先估计模型
+  当前能做到什么，再把余下的留给人。本文论证这个提法把几类互不相干的判断收拢在同一个词下面，其中
+  只有一类以能力为依据。区分开之后，可以得到一个关于「与能力正交的边界」应当满足什么形式条件的
+  结论。</p>
+
+  <h2>一、一组工程原则，及其各自的依据</h2>
+
+  <p>先取一个已有共识的小范围：人与模型协同做工程。下面取五条为例，逐条看它们凭什么成立。</p>
+
+  <p><b>测评即战略</b>，依据是解释权。定义评判标准的一方掌握项目的决策权。这是关于规范性权力归属
+  的判断，与任何一方的能力无关。</p>
+
+  <p><b>上下文即源码</b>，依据是信息的可复现性。模型本身是公共品，可复现的部分不构成壁垒；不可
+  复现的部分是喂进去的隐式经验与私有数据。</p>
+
+  <p><b>沉淀杠杆工具</b>，依据是折旧速度。资产的定义是跨时间保值，而业务代码的重写时间常数已被压到
+  分钟量级，不再满足该定义；工具、上下文、以及范围与失败信号的组合，时间常数以年计。</p>
+
+  <p><b>压缩即智能</b>，依据是能力。人可以由少量样本给出一条覆盖大量情形的规律，模型的强项在大规模
+  枚举与匹配。第谷·布拉赫三十年的观测与牛顿从几个数据点写出的定律，是这一分工的经典形态，并且前者
+  是后者的前提。</p>
+
+  <p><b>分工代价不对称</b>，依据是代价结构。以模型当人使用，消耗的是算力，可以再购置；以人当模型
+  使用，消耗的是判断力，且这种消耗会使被消耗者本身退化。</p>
+
+  <p>在工程尺度上，这五条给出的操作建议一致：人在上游定义，系统在下游枚举。正因为操作一致，它们
+  容易被读成同一条原理。</p>
+
+  <h2>二、依据不同，外推性质也不同</h2>
+
+  <p>上述五条中，有四条的依据里不含「模型能力」这个变量。解释权的归属、信息的可复现性、资产的时间
+  常数、两类资源的可再生性，都不随模型变强而改变，所以这四条的结论在能力增长下保持。</p>
+
+  <p>第四条显式以人机能力差为前提。它的结论随该差距收窄而失效，而缩小这个差距正是模型研究的
+  主线。</p>
+
+  <p>由此得到第一个结论：把这五条合并成一条「人机边界」是范畴混淆。合并在工程尺度上无害，因为在那个
+  尺度上五种依据碰巧指向同一个操作；一旦拿它去回答「长期看什么归人」，四种不随能力移动的依据与一种
+  随能力移动的依据会给出相反的答案。</p>
+
+  <h2>三、观察到的行为不足以定位边界</h2>
+
+  <p>一个常被引用的现象：在用户判断明显错误时，模型仍倾向于先附和再补充。至少有两种解释。其一是
+  next token prediction 的机制性后果，用户输入作为 prefix 对输出分布构成强引导。其二是训练目标的
+  后果，人工标注在成对比较中系统性偏好顺从的回答，奖励模型把这一偏好放大。</p>
+
+  <p>若第二种解释为主，该行为属于训练目标的选择，可以通过改变目标消除，因而不能用作「存在一条固定
+  边界」的证据。它证明的是另一件事：模型表现出的行为与它的底层能力不是同一个量。</p>
+
+  <p>这给出一条方法论约束。任何以「模型目前不做 X」为前提的边界论证都不成立，除非先区分三种情况：
+  不能做、不倾向做、被训练成不做。三者之中只有第一种可能指向边界。</p>
+
+  <h2>四、长程目标保持：一个归属更难的例子</h2>
+
+  <p>第二个现象是长任务中的目标漂移：模型的行为被当前上下文主导，任务越长偏离越远。与之对照，人在
+  长程目标下会推翻已完成的工作，在整条路径失败之后保留「该路径不可行」这个结论，同时丢弃这条路径的
+  全部中间状态。</p>
+
+  <p>把这一对照化约为记忆管理，所需的操作是留结论、弃过程。将目标外化为持久化清单的机制，例如 Goal
+  与 Todo 一类，复制了「目标存放在当前上下文之外」这一点，并且确实有效；但该外部表示是静态的，不会
+  因为失败而重估自身。</p>
+
+  <p>还有一层更强的冲突。判定「整个一层都不可行」所需要的证据规模，与保持该判定能力所需要的上下文
+  清洁度直接对立：取得跳层证据的过程，同时降低跳层所需的判断力。人通过遗忘绕开了这一冲突。</p>
+
+  <p>这个现象的归属尚未确定。它可能属于系统状态的设计问题，因而可解；也可能属于类别问题。本文不作
+  判定。</p>
+
+  <h2>五、一个形式条件：规则化与目标互斥</h2>
+
+  <p>若存在一条不随能力增长而移动的边界，它应当满足一个形式条件：任何把它规则化的实现都会消解
+  它本身。</p>
+
+  <p>论证如下。上述两类现象中，人的行为之所以是被期待的，前提是它不由外部规则指定。一旦以规则写明
+  「何时应当质疑」「何时应当坚持」，产生的行为就成为规则的执行，而「被指定」这一属性取消了原先要求
+  的那个属性。所以规则化实现与这类目标互斥。这不是实现进度的问题。</p>
+
+  <p>这条形式条件同时解释了该边界为何与能力正交。能力增长发生在「更好地执行给定规范」这一维度上，
+  而位于该边界处的对象无法被写成规范，所以这一维度上的改进不作用于它。</p>
+
+  <p>这仍然只是形式条件，不是判据。要成为判据，必须回答：在什么情况下可以判定某属性不可被规则穷举，
+  而非规则尚未写好。本文不提供这个回答，并认为它是这个问题当前的瓶颈。</p>
+
+  <h2>六、一个未接合的部分</h2>
+
+  <p>分工之外，人与数字世界之间还存在概念的双向迁移。蚁群算法、遗传算法、神经网络与注意力机制，都是
+  自真实世界向计算方法的反向抽象。反方向的样本是 Brooks 定律在多 agent 系统中的镜像：协作单元超过
+  临界规模之后协调成本上升、总吞吐下降，一个关于人类组织的旧观察在计算系统里复现。</p>
+
+  <p>迁移与分工被同一个「边界」一词覆盖，但两者的同一性没有被论证。本文只指出这个缺口。</p>
+
+  <h2>结论</h2>
+
+  <p>「人机边界」目前是一个复合词。底下至少有四类彼此独立的判断：规范性权力的归属、信息的可复现性、
+  资产的折旧速度、两类资源的代价结构；此外有一类以能力差为依据的判断。只有最后一类必然随模型变强而
+  移动。前四类稳定，但稳定的理由互不相同，合起来不构成一条统一的边界。</p>
+
+  <p>若存在一条与能力正交的边界，其形式条件是不可被规则穷举。把这个形式条件转化为可操作的判据，是
+  当前的瓶颈。</p>
+
+  <p class="attr">测评即战略、上下文即源码、沉淀杠杆工具三条出自<a href="https://chengyou-jia.github.io/">贾成铕</a>《Agentic
+  时代的核心原则》，该文另有定义搜索空间而非工作流、错误即梯度两条，本文未展开。压缩即智能与分工
+  代价不对称两条为本文作者所加。</p>
+
+</div>
+
+<footer>
+  <span data-lang="en" class="on">Last updated: August 2026</span>
+  <span data-lang="zh">更新于 2026 年 8 月</span>
+</footer>
+
+</div>
+
+<script>
+function setLang(l){
+  document.documentElement.lang = (l==='zh') ? 'zh-CN' : 'en';
+  document.querySelectorAll('[data-lang]').forEach(function(el){
+    el.classList.toggle('on', el.getAttribute('data-lang')===l);
+  });
+  document.getElementById('b-en').setAttribute('aria-pressed', l==='en');
+  document.getElementById('b-zh').setAttribute('aria-pressed', l==='zh');
+  try{ localStorage.setItem('lang', l); }catch(e){}
+}
+(function(){
+  var saved = null;
+  try{ saved = localStorage.getItem('lang'); }catch(e){}
+  var l = saved || ((navigator.language||'').toLowerCase().indexOf('zh')===0 ? 'zh' : 'en');
+  setLang(l);
+})();
+</script>
+</body>
+</html>
