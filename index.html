@@ -17,24 +17,29 @@
   *{box-sizing:border-box}
   body{
     margin:0; background:var(--bg); color:var(--fg);
-    font:16px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",
+    font:16px/1.72 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",
          "PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
     -webkit-font-smoothing:antialiased;
   }
-  .wrap{max-width:780px; margin:0 auto; padding:56px 24px 96px}
   a{color:var(--accent); text-decoration:none}
   a:hover{text-decoration:underline}
 
-  header{display:flex; gap:28px; align-items:flex-start; margin-bottom:14px}
-  header img{width:196px; height:151px; object-fit:cover; border-radius:6px; flex:none}
-  h1{font-size:30px; margin:0 0 6px; letter-spacing:.01em}
-  .role{color:var(--muted); margin:0 0 10px}
-  .links{font-size:14.5px; color:var(--muted)}
-  .links a{margin-right:14px}
+  .page{
+    max-width:1200px; margin:0 auto; padding:40px 28px 84px;
+    display:grid; grid-template-columns:248px minmax(0,1fr); gap:54px; align-items:start;
+  }
 
-  .langbar{margin:22px 0 34px; display:flex; gap:8px}
+  /* ── 左栏:个人信息 ── */
+  .side{position:sticky; top:36px}
+  .side img{width:100%; aspect-ratio:196/151; object-fit:cover; border-radius:6px; display:block}
+  .side h1{font-size:22px; line-height:1.3; margin:16px 0 3px; letter-spacing:.01em}
+  .side .zhname{font-size:16px; font-weight:400; color:var(--muted)}
+  .side .role{color:var(--muted); font-size:13.8px; line-height:1.6; margin:0 0 13px}
+  .side .links{font-size:13.8px; line-height:1.95; margin:0}
+  .side .links a{display:block}
+  .langbar{margin:16px 0 0; display:flex; gap:7px}
   .langbar button{
-    font:inherit; font-size:13.5px; padding:5px 14px; cursor:pointer;
+    font:inherit; font-size:13px; padding:4px 12px; cursor:pointer;
     border:1px solid var(--line); background:transparent; color:var(--muted);
     border-radius:999px;
   }
@@ -42,68 +47,96 @@
     background:var(--accent); border-color:var(--accent); color:#fff;
   }
 
+  /* ── 右栏:导航 + 正文 ── */
+  .main{min-width:0; overflow-wrap:break-word}
+  .nav{
+    position:sticky; top:0; z-index:5; background:var(--bg);
+    padding:9px 0 8px; margin:0 0 4px; border-bottom:1px solid var(--line);
+    font-size:13.5px; display:flex; flex-wrap:wrap; gap:2px 18px;
+  }
+  .nav a{color:var(--muted)}
+  .nav a:hover{color:var(--accent); text-decoration:none}
+
   h2{
     font-size:13px; letter-spacing:.14em; text-transform:uppercase;
     color:var(--muted); font-weight:600;
-    margin:44px 0 14px; padding-bottom:8px; border-bottom:1px solid var(--line);
+    margin:34px 0 12px; padding-bottom:7px; border-bottom:1px solid var(--line);
+    scroll-margin-top:54px;
   }
-  p{margin:0 0 14px}
-  .lead{font-size:17px}
-  .thread{margin:0 0 16px}
-  .thread b{display:block; margin-bottom:2px}
-  .thread span{color:var(--muted); font-size:15.2px}
+  p{margin:0 0 13px}
+  .lead{font-size:16.5px; margin-top:20px}
+  .thread{margin:0 0 14px}
+  .thread b{display:block; margin-bottom:1px}
+  .thread span{color:var(--muted); font-size:15px}
 
-  .pub{margin:0 0 18px}
-  .pub .t{font-weight:600}
-  .pub .a{font-size:14px; color:var(--muted); margin-top:1px}
-  .pub .v{font-size:14px; margin-top:2px}
+  .pub{margin:0 0 13px}
+  .pub .t{font-weight:600; font-size:15.5px; line-height:1.5}
+  .pub .a{font-size:13.6px; color:var(--muted); margin-top:1px}
+  .pub .v{font-size:13.6px; margin-top:1px}
   .venue{font-weight:600}
   .ok{color:#2e7d5b; font-weight:600}
   @media (prefers-color-scheme: dark){ .ok{color:#68c79b} }
-  .eq{font-size:13px; color:var(--muted); margin:-4px 0 18px}
+  .eq{font-size:13px; color:var(--muted); margin:-4px 0 16px}
   .year{font-size:13px; font-weight:600; letter-spacing:.08em; color:var(--muted);
-        margin:26px 0 12px}
-  .year:first-of-type{margin-top:6px}
+        margin:22px 0 10px}
+  .year:first-of-type{margin-top:4px}
   ul.plain{list-style:none; padding:0; margin:0}
   ul.plain li{margin:0 0 9px; font-size:15.2px}
 
-  .proj{display:flex; gap:14px; margin:0 0 16px}
-  .proj .n{flex:none; width:96px; font-weight:600}
-  .proj .d{color:var(--muted); font-size:15.2px}
-  @media (max-width:560px){
-    header{flex-direction:column; gap:18px}
-    header img{width:100%; max-width:320px; height:auto}
+  .proj{display:flex; gap:14px; margin:0 0 14px}
+  .proj .n{flex:none; width:92px; font-weight:600}
+  .proj .d{color:var(--muted); font-size:15px}
+
+  .soon{color:var(--muted); font-style:italic}
+  footer{margin-top:52px; padding-top:16px; border-top:1px solid var(--line);
+         font-size:13.5px; color:var(--muted)}
+
+  [data-lang]{display:none}
+  [data-lang].on{display:block}
+  span[data-lang].on{display:inline}
+
+  @media (max-width:880px){
+    .page{grid-template-columns:minmax(0,1fr); gap:24px; padding:26px 20px 70px}
+    .side{position:static; display:grid; grid-template-columns:132px minmax(0,1fr);
+          gap:16px; align-items:start}
+    .side h1{margin-top:0}
+    .nav{gap:2px 14px; font-size:13px}
     .proj{flex-direction:column; gap:2px}
     .proj .n{width:auto}
   }
-  .soon{color:var(--muted); font-style:italic}
-  footer{margin-top:60px; padding-top:18px; border-top:1px solid var(--line);
-         font-size:13.5px; color:var(--muted)}
-  [data-lang]{display:none}
-  [data-lang].on{display:block}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="page">
 
-<header>
+<aside class="side">
   <img src="assets/photo.jpg" alt="">
-  <div>
-    <h1>Sizhe Dang <span style="font-size:20px;color:var(--muted)">党思哲</span></h1>
+  <div class="sideinfo">
+    <h1>Sizhe Dang <span class="zhname">党思哲</span></h1>
     <p class="role" data-lang="en">PhD student, School of Computer Science and Technology<br>Xi'an Jiaotong University</p>
-    <p class="role" data-lang="zh">西安交通大学 计算机科学与技术学院 博士生</p>
+    <p class="role" data-lang="zh">西安交通大学<br>计算机科学与技术学院 博士生</p>
     <p class="links">
       <a href="mailto:sizhe_dang@outlook.com">sizhe_dang@outlook.com</a>
       <a href="https://github.com/DKmiyan">GitHub</a>
       <a href="https://scholar.google.com/citations?user=CdDUqI4AAAAJ">Google Scholar</a>
     </p>
+    <div class="langbar">
+      <button id="b-en" aria-pressed="true"  onclick="setLang('en')">English</button>
+      <button id="b-zh" aria-pressed="false" onclick="setLang('zh')">中文</button>
+    </div>
   </div>
-</header>
+</aside>
 
-<div class="langbar">
-  <button id="b-en" aria-pressed="true"  onclick="setLang('en')">English</button>
-  <button id="b-zh" aria-pressed="false" onclick="setLang('zh')">中文</button>
-</div>
+<div class="main">
+
+  <nav class="nav">
+    <a data-sec="research" href="#research-en"><span data-lang="en" class="on">Research</span><span data-lang="zh">研究</span></a>
+    <a data-sec="domains" href="#domains-en"><span data-lang="en" class="on">Domains</span><span data-lang="zh">垂域</span></a>
+    <a data-sec="pubs" href="#pubs-en"><span data-lang="en" class="on">Publications</span><span data-lang="zh">论文</span></a>
+    <a data-sec="tools" href="#tools-en"><span data-lang="en" class="on">Tools</span><span data-lang="zh">工具</span></a>
+    <a data-sec="collab" href="#collab-en"><span data-lang="en" class="on">Collaboration</span><span data-lang="zh">合作</span></a>
+    <a data-sec="notes" href="#notes-en"><span data-lang="en" class="on">Notes</span><span data-lang="zh">随笔</span></a>
+  </nav>
 
 <!-- ─────────────────────────── ENGLISH ─────────────────────────── -->
 <div data-lang="en" class="on">
@@ -115,7 +148,7 @@
   Working with them closely exposes specific limitations in current methods and tools, and those
   limitations motivated the tools listed below and several of my research questions.</p>
 
-  <h2>Research</h2>
+  <h2 id="research-en">Research</h2>
 
   <div class="thread"><b>Efficient LLM training and systems</b>
     <span>In large-model training, the memory and communication cost of backpropagation is a
@@ -139,7 +172,7 @@
   <div class="thread"><b>Video and multimodal generation</b>
     <span>Temporal consistency in video editing, the main line of my master's work.</span></div>
 
-  <h2>LLMs in vertical domains</h2>
+  <h2 id="domains-en">LLMs in vertical domains</h2>
 
   <p>The research above was carried out mainly in the following two settings.</p>
 
@@ -152,7 +185,7 @@
     trading.</span></div>
 
 
-  <h2>Publications</h2>
+  <h2 id="pubs-en">Publications</h2>
   <p class="eq">* equal contribution &nbsp;·&nbsp; ✉ corresponding author &nbsp;·&nbsp; entries without a venue are under submission</p>
 
   <div class="year">2026</div>
@@ -248,7 +281,7 @@
     <div class="v"><span class="venue">ICONIP 2023</span> · <span class="ok">accepted</span></div>
   </div>
 
-  <h2>Tools</h2>
+  <h2 id="tools-en">Tools</h2>
   <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
     <div class="d">A unified toolbox for zeroth-order LLM fine-tuning. Eight published methods on
     one code path, a multi-seed arena under equal tuning budget, and a true-gradient microscope
@@ -265,7 +298,7 @@
     SSH handshake inside that tunnel, and leave session ownership with tmux, so a laptop can attach
     to the very same session with plain <code>ssh</code> at any time.</div></div>
 
-  <h2>Collaboration</h2>
+  <h2 id="collab-en">Collaboration</h2>
 
   <p>On the academic side, any of the research questions above: efficient training, harness
   design, statistical monitoring. On the applied side, I work closely with people in healthcare
@@ -275,7 +308,7 @@
   especially like to hear from anyone trying to work out where the boundary between the physical
   and the digital world actually lies.</p>
 
-  <h2>Notes</h2>
+  <h2 id="notes-en">Notes</h2>
   <p>Notes on using vibe coding, and on the two boundaries above.
   <a href="mailto:sizhe_dang@outlook.com">Happy to discuss</a>.</p>
 
@@ -294,7 +327,7 @@
   边界理解得更具体。我的大部分工程工作都会用到大模型，真正深入使用之后才会看清现有方法和工具的具体
   问题，下面的工具和几个研究问题都由此而来。</p>
 
-  <h2>研究方向 · Research</h2>
+  <h2 id="research-zh">研究方向 · Research</h2>
 
   <div class="thread"><b>大模型高效训练与系统 <span style="font-weight:400;color:var(--muted)">Efficient LLM Training &amp; Systems</span></b>
     <span>训练大模型时，反向传播的显存和通信开销是一个瓶颈。我的出发点是低秩结构：多数任务里
@@ -313,7 +346,7 @@
   <div class="thread"><b>视频与多模态生成 <span style="font-weight:400;color:var(--muted)">Video &amp; Multimodal Generation</span></b>
     <span>视频编辑中的时序一致性建模，硕士阶段的主线。</span></div>
 
-  <h2>大模型的垂域落地 · LLMs in Vertical Domains</h2>
+  <h2 id="domains-zh">大模型的垂域落地 · LLMs in Vertical Domains</h2>
 
   <p>上面这些研究，我主要是在下面两个场景里做的。</p>
 
@@ -324,7 +357,7 @@
     <span>电网真实运行约束下的大模型应用，电力市场交易场景。</span></div>
 
 
-  <h2>论文 · Publications</h2>
+  <h2 id="pubs-zh">论文 · Publications</h2>
   <p class="eq">* 共同一作 &nbsp;·&nbsp; ✉ 通讯作者 &nbsp;·&nbsp; 未标注去向者为在投</p>
 
   <div class="year">2026</div>
@@ -420,7 +453,7 @@
     <div class="v"><span class="venue">ICONIP 2023</span> · <span class="ok">已录用</span></div>
   </div>
 
-  <h2>工具开源 · Tools</h2>
+  <h2 id="tools-zh">工具开源 · Tools</h2>
   <div class="proj"><div class="n"><a href="https://github.com/DKmiyan/zookit">zookit</a></div>
     <div class="d">零阶大模型微调的统一工具箱：八种已发表方法收敛到同一条代码路径，等调参预算下的
     多种子竞技场，以及对照精确反传梯度打分的「真梯度显微镜」。</div></div>
@@ -434,7 +467,7 @@
     握手，会话所有权始终归 tmux，笔记本随时能用原生 <code>ssh + tmux attach</code> 接回同一个
     会话。</div></div>
 
-  <h2>合作 · Collaboration</h2>
+  <h2 id="collab-zh">合作 · Collaboration</h2>
 
   <p>学术方面，上面这些研究问题都可以聊：高效训练、harness 设计、统计监控。
   落地方面，我和医疗、电力系统这两个领域合作密切，同时也欢迎新的合作。</p>
@@ -442,7 +475,7 @@
   <p>如果和你正在做的事情有交集，<a href="mailto:sizhe_dang@outlook.com">欢迎来信</a>。特别是想一起弄清楚物理世界和
   数字世界边界的，我很愿意聊。</p>
 
-  <h2>随笔</h2>
+  <h2 id="notes-zh">随笔</h2>
   <p>最近在用 vibe coding，以及对上面谈到的两个边界的一些随想，<a href="mailto:sizhe_dang@outlook.com">欢迎在这里探讨</a>。</p>
 
   <div class="proj"><div class="n"><a href="notes/boundary.html">2026-08</a></div>
@@ -456,13 +489,17 @@
   <span data-lang="zh">更新于 2026 年 8 月</span>
 </footer>
 
-</div>
+</div><!-- /main -->
+</div><!-- /page -->
 
 <script>
 function setLang(l){
   document.documentElement.lang = (l==='zh') ? 'zh-CN' : 'en';
   document.querySelectorAll('[data-lang]').forEach(function(el){
     el.classList.toggle('on', el.getAttribute('data-lang')===l);
+  });
+  document.querySelectorAll('.nav a[data-sec]').forEach(function(a){
+    a.setAttribute('href', '#'+a.getAttribute('data-sec')+'-'+l);
   });
   document.getElementById('b-en').setAttribute('aria-pressed', l==='en');
   document.getElementById('b-zh').setAttribute('aria-pressed', l==='zh');
